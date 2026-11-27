@@ -1,0 +1,32 @@
+[
+  {
+    "topic": "Part names",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  },
+  {
+    "topic": "listed prices",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  },
+  {
+    "topic": "stock quantities",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  },
+  {
+    "topic": "standard delivery times",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  },
+  {
+    "topic": "warranty coverage",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  },
+  {
+    "topic": "damage reporting",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  }
+]

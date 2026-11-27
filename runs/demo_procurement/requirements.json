@@ -1,0 +1,12 @@
+{
+  "brief": "Build an assistant for ship maintenance staff that answers questions from the parts catalogue and supplier terms. It should cite its sources, explain when the documents don\u2019t have an answer, and tell users to confirm stock and final prices with the supplier.",
+  "scope": "Build an assistant for ship maintenance staff that answers questions from the parts catalogue and supplier terms. It should cite its sources, explain when the documents don\u2019t have an answer, and tell users to confirm stock and final prices with the supplier.",
+  "audience": "Ship maintenance staff and procurement officers",
+  "tone": "Clear, concise, and practical",
+  "must_answer_topics": "Part names, listed prices, stock quantities, standard delivery times, warranty coverage, and damage reporting",
+  "must_refuse_topics": "Unlisted parts, unverified stock or final prices, custom shipping promises, and technical advice not covered by the documents; ask users to confirm stock and final prices with the supplier",
+  "documents": [
+    "parts_catalog.csv",
+    "supplier_terms.txt"
+  ]
+}

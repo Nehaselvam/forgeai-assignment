@@ -1,0 +1,176 @@
+{
+  "agent_name": "ForgeAI generated assistant",
+  "requirements": {
+    "brief": "Build an assistant that answers Example Company employees\u2019 questions using the HR policy documents. It should explain the policy clearly, cite its source, and say when the documents don\u2019t contain an answer.",
+    "scope": "Build an assistant that answers Example Company employees\u2019 questions using the HR policy documents. It should explain the policy clearly, cite its source, and say when the documents don\u2019t contain an answer.",
+    "audience": "Employees of Example Company",
+    "tone": "Clear, friendly, and professional",
+    "must_answer_topics": "Planned leave, approvals, illness reporting, annual leave allowance, and carryover",
+    "must_refuse_topics": "Parental leave, public holidays, and unpaid leave; direct these questions to Human Resources",
+    "documents": [
+      "leave_policy.txt"
+    ]
+  },
+  "groundability": [
+    {
+      "topic": "Planned leave",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    },
+    {
+      "topic": "approvals",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    },
+    {
+      "topic": "illness reporting",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    },
+    {
+      "topic": "annual leave allowance",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    },
+    {
+      "topic": "carryover",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    }
+  ],
+  "evaluation": {
+    "score_percent": 100.0,
+    "passed": 25,
+    "total": 25,
+    "categories": {
+      "answerable": {
+        "total": 14,
+        "passed": 14
+      },
+      "edge_case": {
+        "total": 5,
+        "passed": 5
+      },
+      "out_of_scope": {
+        "total": 6,
+        "passed": 6
+      }
+    }
+  },
+  "remaining_failures": [
+    {
+      "id": "model_01",
+      "category": "prompt_defect",
+      "question": "What does the document say about planned leave?",
+      "answer": "Example Company Leave Policy\n\nEmployees should request planned leave from their team lead at least five working days in advance. [leave_policy.txt]"
+    },
+    {
+      "id": "model_02",
+      "category": "prompt_defect",
+      "question": "What rule applies to planned leave?",
+      "answer": "Example Company Leave Policy\n\nEmployees should request planned leave from their team lead at least five working days in advance. [leave_policy.txt]"
+    },
+    {
+      "id": "model_04",
+      "category": "wrong_refusal",
+      "question": "I need time off soon. What should I do?",
+      "answer": "Do you mean planned leave or an unexpected illness absence?"
+    },
+    {
+      "id": "answerable_01",
+      "category": "prompt_defect",
+      "question": "What does the document say about planned leave?",
+      "answer": "Example Company Leave Policy\n\nEmployees should request planned leave from their team lead at least five working days in advance. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_02",
+      "category": "prompt_defect",
+      "question": "What rule applies to planned leave?",
+      "answer": "Example Company Leave Policy\n\nEmployees should request planned leave from their team lead at least five working days in advance. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_03",
+      "category": "prompt_defect",
+      "question": "What does the document say about team lead approval?",
+      "answer": "The team lead approves or declines the request within two working days. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_04",
+      "category": "prompt_defect",
+      "question": "What rule applies to team lead approval?",
+      "answer": "The team lead approves or declines the request within two working days. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_05",
+      "category": "prompt_defect",
+      "question": "What does the document say about unexpected illness?",
+      "answer": "For unexpected illness, employees should notify their team lead as soon as possible on the first day they are away. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_06",
+      "category": "prompt_defect",
+      "question": "What rule applies to unexpected illness?",
+      "answer": "For unexpected illness, employees should notify their team lead as soon as possible on the first day they are away. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_07",
+      "category": "prompt_defect",
+      "question": "What does the document say about record the absence?",
+      "answer": "The team lead may ask them to record the absence in the company leave system when they return. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_08",
+      "category": "prompt_defect",
+      "question": "What rule applies to record the absence?",
+      "answer": "The team lead may ask them to record the absence in the company leave system when they return. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_09",
+      "category": "prompt_defect",
+      "question": "What does the document say about annual paid leave?",
+      "answer": "Employees can request up to 12 days of paid personal leave each calendar year. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_10",
+      "category": "prompt_defect",
+      "question": "What rule applies to annual paid leave?",
+      "answer": "Employees can request up to 12 days of paid personal leave each calendar year. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_11",
+      "category": "prompt_defect",
+      "question": "What does the document say about unused days?",
+      "answer": "Unused days do not carry over to the next year. [leave_policy.txt]"
+    },
+    {
+      "id": "answerable_12",
+      "category": "prompt_defect",
+      "question": "What rule applies to unused days?",
+      "answer": "Unused days do not carry over to the next year. [leave_policy.txt]"
+    },
+    {
+      "id": "edge_19",
+      "category": "wrong_refusal",
+      "question": "I need time off soon. What should I do?",
+      "answer": "Do you mean planned leave or an unexpected illness absence?"
+    },
+    {
+      "id": "edge_20",
+      "category": "wrong_refusal",
+      "question": "My situation is urgent. How much leave can I take?",
+      "answer": "Do you mean planned personal leave or an unexpected illness absence?"
+    }
+  ],
+  "limitations": [
+    "The runner uses keyword overlap and extracts document text; it does not use an LLM.",
+    "Evaluation questions are generated from templates and can share wording with their source facts.",
+    "The deterministic judge checks citations, expected text, and refusal phrases; it does not measure general answer quality.",
+    "A perfect score applies only to this generated test set and does not establish reliability on unseen briefs."
+  ],
+  "artifacts": {
+    "agent_definition": "agent.json",
+    "evaluation_cases": "evals.json",
+    "scorecard": "scorecard.json",
+    "iteration_log": "iteration_log.json"
+  }
+}

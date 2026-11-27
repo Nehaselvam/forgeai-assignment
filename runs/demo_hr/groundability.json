@@ -1,0 +1,27 @@
+[
+  {
+    "topic": "Planned leave",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  },
+  {
+    "topic": "approvals",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  },
+  {
+    "topic": "illness reporting",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  },
+  {
+    "topic": "annual leave allowance",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  },
+  {
+    "topic": "carryover",
+    "status": "supported",
+    "reason": "Each topic term or a recognized variant was found in the documents."
+  }
+]

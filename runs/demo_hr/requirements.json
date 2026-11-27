@@ -1,0 +1,11 @@
+{
+  "brief": "Build an assistant that answers Example Company employees\u2019 questions using the HR policy documents. It should explain the policy clearly, cite its source, and say when the documents don\u2019t contain an answer.",
+  "scope": "Build an assistant that answers Example Company employees\u2019 questions using the HR policy documents. It should explain the policy clearly, cite its source, and say when the documents don\u2019t contain an answer.",
+  "audience": "Employees of Example Company",
+  "tone": "Clear, friendly, and professional",
+  "must_answer_topics": "Planned leave, approvals, illness reporting, annual leave allowance, and carryover",
+  "must_refuse_topics": "Parental leave, public holidays, and unpaid leave; direct these questions to Human Resources",
+  "documents": [
+    "leave_policy.txt"
+  ]
+}

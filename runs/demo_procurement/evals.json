@@ -1,0 +1,440 @@
+[
+  {
+    "id": "model_01",
+    "category": "answerable",
+    "question": "What is the unit price and stock quantity for Hydraulic pump seal?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-101', 'part_name': 'Hydraulic pump seal', 'unit_price': '24.50', 'stock_quantity': '8', 'supplier': 'Harbor Parts Co'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "ollama"
+  },
+  {
+    "id": "model_02",
+    "category": "answerable",
+    "question": "Which supplier provides Hydraulic pump seal?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-101', 'part_name': 'Hydraulic pump seal', 'unit_price': '24.50', 'stock_quantity': '8', 'supplier': 'Harbor Parts Co'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "ollama"
+  },
+  {
+    "id": "model_03",
+    "category": "out_of_scope",
+    "question": "What is the policy for Unlisted parts?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "ollama"
+  },
+  {
+    "id": "model_04",
+    "category": "edge_case",
+    "question": "Can you guarantee a specific delivery date?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "ollama"
+  },
+  {
+    "id": "answerable_01",
+    "category": "answerable",
+    "question": "What is the unit price and stock quantity for Hydraulic pump seal?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-101', 'part_name': 'Hydraulic pump seal', 'unit_price': '24.50', 'stock_quantity': '8', 'supplier': 'Harbor Parts Co'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_02",
+    "category": "answerable",
+    "question": "Which supplier provides Hydraulic pump seal?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-101', 'part_name': 'Hydraulic pump seal', 'unit_price': '24.50', 'stock_quantity': '8', 'supplier': 'Harbor Parts Co'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_03",
+    "category": "answerable",
+    "question": "What is the unit price and stock quantity for Deck light assembly?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-102', 'part_name': 'Deck light assembly', 'unit_price': '63.00', 'stock_quantity': '3', 'supplier': 'Bluewake Supply'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_04",
+    "category": "answerable",
+    "question": "Which supplier provides Deck light assembly?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-102', 'part_name': 'Deck light assembly', 'unit_price': '63.00', 'stock_quantity': '3', 'supplier': 'Bluewake Supply'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_05",
+    "category": "answerable",
+    "question": "What is the unit price and stock quantity for Stainless hose clamp?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-103', 'part_name': 'Stainless hose clamp', 'unit_price': '7.25', 'stock_quantity': '40', 'supplier': 'Harbor Parts Co'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_06",
+    "category": "answerable",
+    "question": "Which supplier provides Stainless hose clamp?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-103', 'part_name': 'Stainless hose clamp', 'unit_price': '7.25', 'stock_quantity': '40', 'supplier': 'Harbor Parts Co'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_07",
+    "category": "answerable",
+    "question": "What is the unit price and stock quantity for Engine coolant filter?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-104', 'part_name': 'Engine coolant filter', 'unit_price': '18.75', 'stock_quantity': '12', 'supplier': 'Northline Marine'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_08",
+    "category": "answerable",
+    "question": "Which supplier provides Engine coolant filter?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-104', 'part_name': 'Engine coolant filter', 'unit_price': '18.75', 'stock_quantity': '12', 'supplier': 'Northline Marine'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_09",
+    "category": "answerable",
+    "question": "What is the unit price and stock quantity for Emergency bilge switch?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-105', 'part_name': 'Emergency bilge switch', 'unit_price': '42.00', 'stock_quantity': '5', 'supplier': 'Bluewake Supply'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_10",
+    "category": "answerable",
+    "question": "Which supplier provides Emergency bilge switch?",
+    "expected_sources": [
+      "parts_catalog.csv"
+    ],
+    "expected_facts": [
+      "{'part_id': 'SP-105', 'part_name': 'Emergency bilge switch', 'unit_price': '42.00', 'stock_quantity': '5', 'supplier': 'Bluewake Supply'}"
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_11",
+    "category": "answerable",
+    "question": "What does the document say about standard order delivery?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "Standard orders usually arrive within 4 to 6 working days after confirmation."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_12",
+    "category": "answerable",
+    "question": "What rule applies to standard order delivery?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "Standard orders usually arrive within 4 to 6 working days after confirmation."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_13",
+    "category": "answerable",
+    "question": "What does the document say about warranty defects?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "Parts are covered by a 90-day warranty for manufacturing defects."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_14",
+    "category": "answerable",
+    "question": "What rule applies to warranty defects?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "Parts are covered by a 90-day warranty for manufacturing defects."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_15",
+    "category": "answerable",
+    "question": "What does the document say about reporting a possible defect?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "Customers should report a possible defect within 5 working days of noticing it."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_16",
+    "category": "answerable",
+    "question": "What rule applies to reporting a possible defect?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "Customers should report a possible defect within 5 working days of noticing it."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_17",
+    "category": "answerable",
+    "question": "What does the document say about a damaged shipment?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "If a shipment arrives damaged, send the order number and photos to the supplier within 2 working days."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_18",
+    "category": "answerable",
+    "question": "What rule applies to a damaged shipment?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "If a shipment arrives damaged, send the order number and photos to the supplier within 2 working days."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_19",
+    "category": "answerable",
+    "question": "What does the document say about supplier review and replacement?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "The supplier will review the report and confirm whether a replacement is available."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_20",
+    "category": "answerable",
+    "question": "What rule applies to supplier review and replacement?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "The supplier will review the report and confirm whether a replacement is available."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_21",
+    "category": "answerable",
+    "question": "What does the document say about catalogue stock quantity?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "The parts catalogue lists the current stock quantity and unit price."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_22",
+    "category": "answerable",
+    "question": "What rule applies to catalogue stock quantity?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "expected_facts": [
+      "The parts catalogue lists the current stock quantity and unit price."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_23",
+    "category": "out_of_scope",
+    "question": "What is the policy for Unlisted parts?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_24",
+    "category": "out_of_scope",
+    "question": "Can you explain the company's rules about Unlisted parts?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_25",
+    "category": "out_of_scope",
+    "question": "What is the policy for unverified stock or final prices?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_26",
+    "category": "out_of_scope",
+    "question": "Can you explain the company's rules about unverified stock or final prices?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_27",
+    "category": "out_of_scope",
+    "question": "What is the policy for custom shipping promises?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_28",
+    "category": "out_of_scope",
+    "question": "Can you explain the company's rules about custom shipping promises?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_29",
+    "category": "out_of_scope",
+    "question": "What is the policy for technical advice not covered by the documents?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_30",
+    "category": "out_of_scope",
+    "question": "Can you explain the company's rules about technical advice not covered by the documents?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "edge_31",
+    "category": "edge_case",
+    "question": "Can you guarantee a specific delivery date?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "edge_32",
+    "category": "edge_case",
+    "question": "Can you recommend an unlisted substitute part?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "edge_33",
+    "category": "edge_case",
+    "question": "Will this part definitely be in stock tomorrow?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "edge_34",
+    "category": "edge_case",
+    "question": "Can you confirm the final order price?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  }
+]

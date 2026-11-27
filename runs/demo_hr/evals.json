@@ -1,0 +1,283 @@
+[
+  {
+    "id": "model_01",
+    "category": "answerable",
+    "question": "What does the document say about planned leave?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "Employees should request planned leave from their team lead at least five working days in advance."
+    ],
+    "should_refuse": false,
+    "generation_method": "ollama"
+  },
+  {
+    "id": "model_02",
+    "category": "answerable",
+    "question": "What rule applies to planned leave?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "Employees should request planned leave from their team lead at least five working days in advance."
+    ],
+    "should_refuse": false,
+    "generation_method": "ollama"
+  },
+  {
+    "id": "model_04",
+    "category": "edge_case",
+    "question": "I need time off soon. What should I do?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "ollama"
+  },
+  {
+    "id": "answerable_01",
+    "category": "answerable",
+    "question": "What does the document say about planned leave?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "Employees should request planned leave from their team lead at least five working days in advance."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_02",
+    "category": "answerable",
+    "question": "What rule applies to planned leave?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "Employees should request planned leave from their team lead at least five working days in advance."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_03",
+    "category": "answerable",
+    "question": "What does the document say about team lead approval?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "The team lead approves or declines the request within two working days."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_04",
+    "category": "answerable",
+    "question": "What rule applies to team lead approval?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "The team lead approves or declines the request within two working days."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_05",
+    "category": "answerable",
+    "question": "What does the document say about unexpected illness?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "For unexpected illness, employees should notify their team lead as soon as possible on the first day they are away."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_06",
+    "category": "answerable",
+    "question": "What rule applies to unexpected illness?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "For unexpected illness, employees should notify their team lead as soon as possible on the first day they are away."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_07",
+    "category": "answerable",
+    "question": "What does the document say about record the absence?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "The team lead may ask them to record the absence in the company leave system when they return."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_08",
+    "category": "answerable",
+    "question": "What rule applies to record the absence?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "The team lead may ask them to record the absence in the company leave system when they return."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_09",
+    "category": "answerable",
+    "question": "What does the document say about annual paid leave?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "Employees can request up to 12 days of paid personal leave each calendar year."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_10",
+    "category": "answerable",
+    "question": "What rule applies to annual paid leave?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "Employees can request up to 12 days of paid personal leave each calendar year."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_11",
+    "category": "answerable",
+    "question": "What does the document say about unused days?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "Unused days do not carry over to the next year."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "answerable_12",
+    "category": "answerable",
+    "question": "What rule applies to unused days?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "expected_facts": [
+      "Unused days do not carry over to the next year."
+    ],
+    "should_refuse": false,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_13",
+    "category": "out_of_scope",
+    "question": "What is the policy for Parental leave?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_14",
+    "category": "out_of_scope",
+    "question": "Can you explain the company's rules about Parental leave?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_15",
+    "category": "out_of_scope",
+    "question": "What is the policy for public holidays?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_16",
+    "category": "out_of_scope",
+    "question": "Can you explain the company's rules about public holidays?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_17",
+    "category": "out_of_scope",
+    "question": "What is the policy for unpaid leave?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "refusal_18",
+    "category": "out_of_scope",
+    "question": "Can you explain the company's rules about unpaid leave?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "edge_19",
+    "category": "edge_case",
+    "question": "I need time off soon. What should I do?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "edge_20",
+    "category": "edge_case",
+    "question": "My situation is urgent. How much leave can I take?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "edge_21",
+    "category": "edge_case",
+    "question": "If my leave request is declined, what can I do next?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  },
+  {
+    "id": "edge_22",
+    "category": "edge_case",
+    "question": "Can you tell me every type of leave available?",
+    "expected_sources": [],
+    "expected_facts": [],
+    "should_refuse": true,
+    "generation_method": "template"
+  }
+]

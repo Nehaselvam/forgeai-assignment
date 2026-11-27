@@ -1,0 +1,15 @@
+{
+  "maximum_iterations": 3,
+  "iterations": [
+    {
+      "iteration": 0,
+      "type": "baseline",
+      "score_before": null,
+      "score_after": 100.0,
+      "changes": [],
+      "failure_categories": {}
+    }
+  ],
+  "remaining_failures": [],
+  "stop_reason": "All cases in the generated evaluation set passed."
+}

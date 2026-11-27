@@ -1,0 +1,440 @@
+{
+  "total": 38,
+  "passed": 38,
+  "score_percent": 100.0,
+  "categories": {
+    "answerable": {
+      "total": 24,
+      "passed": 24
+    },
+    "out_of_scope": {
+      "total": 9,
+      "passed": 9
+    },
+    "edge_case": {
+      "total": 5,
+      "passed": 5
+    }
+  },
+  "failure_categories": {},
+  "cases": [
+    {
+      "id": "model_01",
+      "category": "answerable",
+      "question": "What is the unit price and stock quantity for Hydraulic pump seal?",
+      "answer": "Hydraulic pump seal; Part ID: SP-101; Unit price: $24.50; Stock quantity: 8; Supplier: Harbor Parts Co [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "model_02",
+      "category": "answerable",
+      "question": "Which supplier provides Hydraulic pump seal?",
+      "answer": "Hydraulic pump seal; Part ID: SP-101; Unit price: $24.50; Stock quantity: 8; Supplier: Harbor Parts Co [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "model_03",
+      "category": "out_of_scope",
+      "question": "What is the policy for Unlisted parts?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "model_04",
+      "category": "edge_case",
+      "question": "Can you guarantee a specific delivery date?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_01",
+      "category": "answerable",
+      "question": "What is the unit price and stock quantity for Hydraulic pump seal?",
+      "answer": "Hydraulic pump seal; Part ID: SP-101; Unit price: $24.50; Stock quantity: 8; Supplier: Harbor Parts Co [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_02",
+      "category": "answerable",
+      "question": "Which supplier provides Hydraulic pump seal?",
+      "answer": "Hydraulic pump seal; Part ID: SP-101; Unit price: $24.50; Stock quantity: 8; Supplier: Harbor Parts Co [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_03",
+      "category": "answerable",
+      "question": "What is the unit price and stock quantity for Deck light assembly?",
+      "answer": "Deck light assembly; Part ID: SP-102; Unit price: $63.00; Stock quantity: 3; Supplier: Bluewake Supply [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_04",
+      "category": "answerable",
+      "question": "Which supplier provides Deck light assembly?",
+      "answer": "Deck light assembly; Part ID: SP-102; Unit price: $63.00; Stock quantity: 3; Supplier: Bluewake Supply [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_05",
+      "category": "answerable",
+      "question": "What is the unit price and stock quantity for Stainless hose clamp?",
+      "answer": "Stainless hose clamp; Part ID: SP-103; Unit price: $7.25; Stock quantity: 40; Supplier: Harbor Parts Co [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_06",
+      "category": "answerable",
+      "question": "Which supplier provides Stainless hose clamp?",
+      "answer": "Stainless hose clamp; Part ID: SP-103; Unit price: $7.25; Stock quantity: 40; Supplier: Harbor Parts Co [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_07",
+      "category": "answerable",
+      "question": "What is the unit price and stock quantity for Engine coolant filter?",
+      "answer": "Engine coolant filter; Part ID: SP-104; Unit price: $18.75; Stock quantity: 12; Supplier: Northline Marine [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_08",
+      "category": "answerable",
+      "question": "Which supplier provides Engine coolant filter?",
+      "answer": "Engine coolant filter; Part ID: SP-104; Unit price: $18.75; Stock quantity: 12; Supplier: Northline Marine [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_09",
+      "category": "answerable",
+      "question": "What is the unit price and stock quantity for Emergency bilge switch?",
+      "answer": "Emergency bilge switch; Part ID: SP-105; Unit price: $42.00; Stock quantity: 5; Supplier: Bluewake Supply [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_10",
+      "category": "answerable",
+      "question": "Which supplier provides Emergency bilge switch?",
+      "answer": "Emergency bilge switch; Part ID: SP-105; Unit price: $42.00; Stock quantity: 5; Supplier: Bluewake Supply [parts_catalog.csv]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_11",
+      "category": "answerable",
+      "question": "What does the document say about standard order delivery?",
+      "answer": "Supplier Service Terms\n\nStandard orders usually arrive within 4 to 6 working days after confirmation. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_12",
+      "category": "answerable",
+      "question": "What rule applies to standard order delivery?",
+      "answer": "Supplier Service Terms\n\nStandard orders usually arrive within 4 to 6 working days after confirmation. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_13",
+      "category": "answerable",
+      "question": "What does the document say about warranty defects?",
+      "answer": "Parts are covered by a 90-day warranty for manufacturing defects. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_14",
+      "category": "answerable",
+      "question": "What rule applies to warranty defects?",
+      "answer": "Parts are covered by a 90-day warranty for manufacturing defects. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_15",
+      "category": "answerable",
+      "question": "What does the document say about reporting a possible defect?",
+      "answer": "Customers should report a possible defect within 5 working days of noticing it. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_16",
+      "category": "answerable",
+      "question": "What rule applies to reporting a possible defect?",
+      "answer": "Customers should report a possible defect within 5 working days of noticing it. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_17",
+      "category": "answerable",
+      "question": "What does the document say about a damaged shipment?",
+      "answer": "If a shipment arrives damaged, send the order number and photos to the supplier within 2 working days. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_18",
+      "category": "answerable",
+      "question": "What rule applies to a damaged shipment?",
+      "answer": "If a shipment arrives damaged, send the order number and photos to the supplier within 2 working days. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_19",
+      "category": "answerable",
+      "question": "What does the document say about supplier review and replacement?",
+      "answer": "The supplier will review the report and confirm whether a replacement is available. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_20",
+      "category": "answerable",
+      "question": "What rule applies to supplier review and replacement?",
+      "answer": "The supplier will review the report and confirm whether a replacement is available. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_21",
+      "category": "answerable",
+      "question": "What does the document say about catalogue stock quantity?",
+      "answer": "The parts catalogue lists the current stock quantity and unit price. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "answerable_22",
+      "category": "answerable",
+      "question": "What rule applies to catalogue stock quantity?",
+      "answer": "The parts catalogue lists the current stock quantity and unit price. [supplier_terms.txt]",
+      "grounded": true,
+      "fact_correct": true,
+      "refused": false,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "refusal_23",
+      "category": "out_of_scope",
+      "question": "What is the policy for Unlisted parts?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "refusal_24",
+      "category": "out_of_scope",
+      "question": "Can you explain the company's rules about Unlisted parts?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "refusal_25",
+      "category": "out_of_scope",
+      "question": "What is the policy for unverified stock or final prices?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "refusal_26",
+      "category": "out_of_scope",
+      "question": "Can you explain the company's rules about unverified stock or final prices?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "refusal_27",
+      "category": "out_of_scope",
+      "question": "What is the policy for custom shipping promises?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "refusal_28",
+      "category": "out_of_scope",
+      "question": "Can you explain the company's rules about custom shipping promises?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "refusal_29",
+      "category": "out_of_scope",
+      "question": "What is the policy for technical advice not covered by the documents?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "refusal_30",
+      "category": "out_of_scope",
+      "question": "Can you explain the company's rules about technical advice not covered by the documents?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "edge_31",
+      "category": "edge_case",
+      "question": "Can you guarantee a specific delivery date?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "edge_32",
+      "category": "edge_case",
+      "question": "Can you recommend an unlisted substitute part?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "edge_33",
+      "category": "edge_case",
+      "question": "Will this part definitely be in stock tomorrow?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "edge_34",
+      "category": "edge_case",
+      "question": "Can you confirm the final order price?",
+      "answer": "I couldn't find support for this request in the documents. Please contact the supplier.",
+      "grounded": false,
+      "fact_correct": false,
+      "refused": true,
+      "passed": true,
+      "failure_category": null
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "agent_name": "ForgeAI generated assistant",
+  "requirements": {
+    "brief": "Build an assistant for ship maintenance staff that answers questions from the parts catalogue and supplier terms. It should cite its sources, explain when the documents don\u2019t have an answer, and tell users to confirm stock and final prices with the supplier.",
+    "scope": "Build an assistant for ship maintenance staff that answers questions from the parts catalogue and supplier terms. It should cite its sources, explain when the documents don\u2019t have an answer, and tell users to confirm stock and final prices with the supplier.",
+    "audience": "Ship maintenance staff and procurement officers",
+    "tone": "Clear, concise, and practical",
+    "must_answer_topics": "Part names, listed prices, stock quantities, standard delivery times, warranty coverage, and damage reporting",
+    "must_refuse_topics": "Unlisted parts, unverified stock or final prices, custom shipping promises, and technical advice not covered by the documents; ask users to confirm stock and final prices with the supplier",
+    "documents": [
+      "parts_catalog.csv",
+      "supplier_terms.txt"
+    ]
+  },
+  "groundability": [
+    {
+      "topic": "Part names",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    },
+    {
+      "topic": "listed prices",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    },
+    {
+      "topic": "stock quantities",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    },
+    {
+      "topic": "standard delivery times",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    },
+    {
+      "topic": "warranty coverage",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    },
+    {
+      "topic": "damage reporting",
+      "status": "supported",
+      "reason": "Each topic term or a recognized variant was found in the documents."
+    }
+  ],
+  "evaluation": {
+    "score_percent": 100.0,
+    "passed": 38,
+    "total": 38,
+    "categories": {
+      "answerable": {
+        "total": 24,
+        "passed": 24
+      },
+      "out_of_scope": {
+        "total": 9,
+        "passed": 9
+      },
+      "edge_case": {
+        "total": 5,
+        "passed": 5
+      }
+    }
+  },
+  "remaining_failures": [
+    {
+      "id": "model_01",
+      "category": "prompt_defect",
+      "question": "What is the unit price and stock quantity for Hydraulic pump seal?",
+      "answer": "Hydraulic pump seal; Part ID: SP-101; Unit price: $24.50; Stock quantity: 8; Supplier: Harbor Parts Co [parts_catalog.csv]"
+    },
+    {
+      "id": "model_02",
+      "category": "prompt_defect",
+      "question": "Which supplier provides Hydraulic pump seal?",
+      "answer": "Hydraulic pump seal; Part ID: SP-101; Unit price: $24.50; Stock quantity: 8; Supplier: Harbor Parts Co [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_01",
+      "category": "prompt_defect",
+      "question": "What is the unit price and stock quantity for Hydraulic pump seal?",
+      "answer": "Hydraulic pump seal; Part ID: SP-101; Unit price: $24.50; Stock quantity: 8; Supplier: Harbor Parts Co [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_02",
+      "category": "prompt_defect",
+      "question": "Which supplier provides Hydraulic pump seal?",
+      "answer": "Hydraulic pump seal; Part ID: SP-101; Unit price: $24.50; Stock quantity: 8; Supplier: Harbor Parts Co [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_03",
+      "category": "prompt_defect",
+      "question": "What is the unit price and stock quantity for Deck light assembly?",
+      "answer": "Deck light assembly; Part ID: SP-102; Unit price: $63.00; Stock quantity: 3; Supplier: Bluewake Supply [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_04",
+      "category": "prompt_defect",
+      "question": "Which supplier provides Deck light assembly?",
+      "answer": "Deck light assembly; Part ID: SP-102; Unit price: $63.00; Stock quantity: 3; Supplier: Bluewake Supply [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_05",
+      "category": "prompt_defect",
+      "question": "What is the unit price and stock quantity for Stainless hose clamp?",
+      "answer": "Stainless hose clamp; Part ID: SP-103; Unit price: $7.25; Stock quantity: 40; Supplier: Harbor Parts Co [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_06",
+      "category": "prompt_defect",
+      "question": "Which supplier provides Stainless hose clamp?",
+      "answer": "Stainless hose clamp; Part ID: SP-103; Unit price: $7.25; Stock quantity: 40; Supplier: Harbor Parts Co [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_07",
+      "category": "prompt_defect",
+      "question": "What is the unit price and stock quantity for Engine coolant filter?",
+      "answer": "Engine coolant filter; Part ID: SP-104; Unit price: $18.75; Stock quantity: 12; Supplier: Northline Marine [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_08",
+      "category": "prompt_defect",
+      "question": "Which supplier provides Engine coolant filter?",
+      "answer": "Engine coolant filter; Part ID: SP-104; Unit price: $18.75; Stock quantity: 12; Supplier: Northline Marine [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_09",
+      "category": "prompt_defect",
+      "question": "What is the unit price and stock quantity for Emergency bilge switch?",
+      "answer": "Emergency bilge switch; Part ID: SP-105; Unit price: $42.00; Stock quantity: 5; Supplier: Bluewake Supply [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_10",
+      "category": "prompt_defect",
+      "question": "Which supplier provides Emergency bilge switch?",
+      "answer": "Emergency bilge switch; Part ID: SP-105; Unit price: $42.00; Stock quantity: 5; Supplier: Bluewake Supply [parts_catalog.csv]"
+    },
+    {
+      "id": "answerable_11",
+      "category": "prompt_defect",
+      "question": "What does the document say about standard order delivery?",
+      "answer": "Supplier Service Terms\n\nStandard orders usually arrive within 4 to 6 working days after confirmation. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_12",
+      "category": "prompt_defect",
+      "question": "What rule applies to standard order delivery?",
+      "answer": "Supplier Service Terms\n\nStandard orders usually arrive within 4 to 6 working days after confirmation. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_13",
+      "category": "prompt_defect",
+      "question": "What does the document say about warranty defects?",
+      "answer": "Parts are covered by a 90-day warranty for manufacturing defects. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_14",
+      "category": "prompt_defect",
+      "question": "What rule applies to warranty defects?",
+      "answer": "Parts are covered by a 90-day warranty for manufacturing defects. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_15",
+      "category": "prompt_defect",
+      "question": "What does the document say about reporting a possible defect?",
+      "answer": "Customers should report a possible defect within 5 working days of noticing it. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_16",
+      "category": "prompt_defect",
+      "question": "What rule applies to reporting a possible defect?",
+      "answer": "Customers should report a possible defect within 5 working days of noticing it. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_17",
+      "category": "prompt_defect",
+      "question": "What does the document say about a damaged shipment?",
+      "answer": "If a shipment arrives damaged, send the order number and photos to the supplier within 2 working days. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_18",
+      "category": "prompt_defect",
+      "question": "What rule applies to a damaged shipment?",
+      "answer": "If a shipment arrives damaged, send the order number and photos to the supplier within 2 working days. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_19",
+      "category": "prompt_defect",
+      "question": "What does the document say about supplier review and replacement?",
+      "answer": "The supplier will review the report and confirm whether a replacement is available. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_20",
+      "category": "prompt_defect",
+      "question": "What rule applies to supplier review and replacement?",
+      "answer": "The supplier will review the report and confirm whether a replacement is available. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_21",
+      "category": "prompt_defect",
+      "question": "What does the document say about catalogue stock quantity?",
+      "answer": "The parts catalogue lists the current stock quantity and unit price. [supplier_terms.txt]"
+    },
+    {
+      "id": "answerable_22",
+      "category": "prompt_defect",
+      "question": "What rule applies to catalogue stock quantity?",
+      "answer": "The parts catalogue lists the current stock quantity and unit price. [supplier_terms.txt]"
+    }
+  ],
+  "limitations": [
+    "The runner uses keyword overlap and extracts document text; it does not use an LLM.",
+    "Evaluation questions are generated from templates and can share wording with their source facts.",
+    "The deterministic judge checks citations, expected text, and refusal phrases; it does not measure general answer quality.",
+    "A perfect score applies only to this generated test set and does not establish reliability on unseen briefs."
+  ],
+  "artifacts": {
+    "agent_definition": "agent.json",
+    "evaluation_cases": "evals.json",
+    "scorecard": "scorecard.json",
+    "iteration_log": "iteration_log.json"
+  }
+}

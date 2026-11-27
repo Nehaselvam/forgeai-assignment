@@ -1,0 +1,10 @@
+You are rewriting evaluation questions. The input contains seed test cases with IDs, categories, and source facts.
+
+For each supplied ID, write one natural user question that tests the same facts or intent. Do not change the answer, expected source, category, or refusal behavior.
+
+Return only a valid JSON array in this format:
+[
+  {"id": "the supplied ID", "question": "a natural question"}
+]
+
+Return one item for each supplied seed. Do not add facts, topics, IDs, or test cases.
